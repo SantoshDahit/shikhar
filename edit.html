@@ -27,7 +27,7 @@ fieldset{border:1px solid var(--line);border-radius:8px;margin:20px 0 0;padding:
 <div id="ed" hidden><aside><button id="site">Site text and papers</button> <button id="add">New lesson</button><label for="find">Find a lesson</label><input id="find" type="search"><nav id="list" aria-label="Lessons"></nav></aside><main><div class="top"><h1 id="ti"></h1><button class="q" id="view">See on site</button><button class="q del" id="undo" hidden>Undo changes</button><button class="p" id="save" disabled>Save</button><p id="msg" role="status"></p></div><div id="form"></div></main></div>
 <script>
 (() => {
-const $ = s => document.querySelector(s), J = o => JSON.stringify(o), GN = { g: 'General knowledge', s: 'Nayab Subba Paper II', k: 'Kharidar written papers', n: 'Nayab Subba: administration', a: 'Nayab Subba: accounts, audit', r: 'Nayab Subba: revenue', j: 'Nayab Subba: justice', f: 'Nayab Subba: foreign service', e: 'Officer: English', o: 'Officer written papers', x: 'Officer: foreign service' };
+const $ = s => document.querySelector(s), J = o => JSON.stringify(o), GN = { g: 'General knowledge (shared)', h: 'Officer: general knowledge', s: 'Nayab Subba Paper II', k: 'Kharidar written papers', n: 'Nayab Subba: administration', a: 'Nayab Subba: accounts, audit', r: 'Nayab Subba: revenue', j: 'Nayab Subba: justice', f: 'Nayab Subba: foreign service', e: 'Officer: English', o: 'Officer written papers', x: 'Officer: foreign service' };
 let dir, A = {}, site, cur = null, dirty = false;
 const el = (t, p = {}, ...k) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e; };
 const say = (t, bad) => { $('#msg').textContent = t; $('#msg').className = bad ? 'bad' : ''; };
@@ -91,7 +91,7 @@ function card(l, c, i, open) {
   d.append(el('div', { className: 'row' }, btn('Add a question', () => { c.q.push(newQ()); redraw(again); }), btn('Delete this part', e => sure(e.target, () => { l.cards.splice(i, 1); redraw(() => form(-1)); }), 'q del')));
   return d;
 }
-const places = () => { const p = []; for (const x of Object.values(site.exams)) x.w.forEach((w, i) => { const n = `${x.n}, paper ${i + 2}`; (w.parts || []).forEach(z => p.push([`${n}: ${z[0]}`, z[2]])); (w.groups || []).forEach(z => p.push([`${n}: ${z[1]}`, z[2]])); }); p.push(['General knowledge (all exams)', site.gk]); return p; };
+const places = () => { const p = []; for (const x of Object.values(site.exams)) x.w.forEach((w, i) => { const n = `${x.n}, paper ${i + 2}`; (w.parts || []).forEach(z => p.push([`${n}: ${z[0]}`, z[2]])); (w.groups || []).forEach(z => p.push([`${n}: ${z[1]}`, z[2]])); }); p.push(['General knowledge (all exams)', site.gk]); for (const x of Object.values(site.exams)) if (x.own) p.push([`${x.n}, paper 1: ${x.own[0]}`, x.own[1]]); return p; };
 
 /* ---------- site form ---------- */
 const HN = { brand: ['Site name'], h1: ['Main headline', '{ } marks the highlighted words'], intro: ['Text under the headline'], photo: ['Photo caption'], pickTitle: ['Heading: choose an exam'], quizTitle: ['Heading: try a question'], quizText: ['Text: try a question'], answerTitle: ['Heading: model answer'], answerText: ['Text: model answer'], gkTitle: ['Heading: general knowledge'], gkText: ['Text: general knowledge'], footer: ['Footer, first text'], footer2: ['Footer, second text'] };
@@ -99,7 +99,7 @@ const order = (name, arr, redo) => { const s = el('details', { className: 'c' },
   const p = el('select', { ariaLabel: 'Add a lesson to ' + name }, el('option', { value: '' }, 'Add a lesson here…'), ...Object.keys(A).sort().filter(i => !arr.includes(i)).map(i => el('option', { value: i }, A[i].n))); p.onchange = () => { arr.push(p.value); redraw(redo); }; s.append(el('div', { className: 'row' }, p)); return s; };
 function siteForm() {
   const f = el('fieldset', {}, el('legend', {}, 'Home page')); for (const k in HN) f.append(field(HN[k][0], site.home, k, site.home[k].length > 50, HN[k][1])); const out = [f];
-  for (const x of Object.values(site.exams)) { const e = el('fieldset', {}, el('legend', {}, x.n), field('Name', x, 'n'), field('Level', x, 'lv'), field('Red handwritten note', x, 'nb'), field('First paper details', x, 'p1')); x.st.forEach(s => e.append(field(`${s[1]}: note`, s, 2))); x.w.forEach((w, i) => { e.append(el('h2', { style: 'margin-top:26px' }, `Paper ${i + 2}`), field('Title', w, 't'), field('Details', w, 'i')); (w.parts || w.groups).forEach(z => e.append(order(w.parts ? z[0] : z[1], z[2], () => form()))); }); out.push(e); }
+  for (const x of Object.values(site.exams)) { const e = el('fieldset', {}, el('legend', {}, x.n), field('Name', x, 'n'), field('Level', x, 'lv'), field('Red handwritten note', x, 'nb'), field('First paper details', x, 'p1')); x.st.forEach(s => e.append(field(`${s[1]}: note`, s, 2))); if (x.own) e.append(order(x.own[0], x.own[1], () => form())); x.w.forEach((w, i) => { e.append(el('h2', { style: 'margin-top:26px' }, `Paper ${i + 2}`), field('Title', w, 't'), field('Details', w, 'i')); (w.parts || w.groups).forEach(z => e.append(order(w.parts ? z[0] : z[1], z[2], () => form()))); }); out.push(e); }
   return out;
 }
 
