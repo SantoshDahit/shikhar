@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>शिखर editor</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151a22);--ink:light-dark(#1c2330,#e8ecf2);--mut:light-dark(#566072,#a3aebf);--line:light-dark(#cfd8e4,#3a475c);--soft:light-dark(#f2f6fb,#1c232e);--blue:light-dark(#1d3f94,#9dbcff);--btn:light-dark(#1d3f94,#2f57b8);--red:light-dark(#b81c27,#ff9191)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Noto Sans Devanagari",system-ui,sans-serif}
+h1,h2,h3,p{margin:0}h1{font-size:28px}h2{font-size:22px}a{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button,input,select,textarea{font:inherit;color:inherit}button{min-height:44px;padding:6px 16px;border:1.5px solid var(--btn);border-radius:6px;background:var(--bg);color:var(--blue);font-weight:700;cursor:pointer}button.p{background:var(--btn);color:#fff}button.q{border-color:transparent;font-weight:500;padding-inline:8px}button.q.del{color:var(--red)}button:disabled{opacity:.5;cursor:default}
+input,select,textarea{width:100%;padding:8px 10px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg)}textarea{resize:vertical;field-sizing:content;min-height:46px}label{display:block;font-weight:700;margin-top:14px}label small,.h{font-weight:400;color:var(--mut);font-size:16px}
+#start{max-width:640px;margin:12vh auto;padding:0 20px;display:grid;gap:18px;justify-items:start}
+#ed{display:grid;grid-template-columns:310px minmax(0,1fr);height:100dvh}#ed[hidden]{display:none}aside{border-right:1px solid var(--line);overflow:auto;padding:16px}main{overflow:auto;padding:0 max(20px,4vw) 120px}
+#list{margin-top:12px}#list a{display:block;padding:7px 8px;text-decoration:none;color:inherit;border-radius:5px;line-height:1.45}#list a:hover{background:var(--soft)}#list a.on{background:var(--btn);color:#fff}#list h3{font-size:16px;color:var(--mut);margin:16px 8px 2px}
+.top{position:sticky;top:0;background:var(--bg);z-index:5;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.top h1{flex:1 1 300px;line-height:1.3}#msg{flex-basis:100%;font-size:16px}#msg.bad{color:var(--red);white-space:pre-line}
+details.c{border:1px solid var(--line);border-radius:8px;margin-top:18px;padding:0 18px}details.c>summary{cursor:pointer;font-weight:700;font-size:19px;padding:12px 0}details.c[open]{padding-bottom:18px}
+.pair{display:grid;grid-template-columns:2fr 3fr auto;gap:8px;margin-top:8px}.qb{border-top:1px solid var(--line);margin-top:18px;padding-top:4px}.op{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;margin-top:8px}.op input[type=radio]{width:22px;height:22px;accent-color:var(--btn)}.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+fieldset{border:1px solid var(--line);border-radius:8px;margin:20px 0 0;padding:6px 18px 18px}legend{font-weight:700;font-size:20px;padding:0 6px}
+@media(max-width:800px){#ed{display:block;height:auto}aside{max-height:40vh;border-right:0;border-bottom:1px solid var(--line)}main{overflow:visible}.pair{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="start"><h1>Edit शिखर</h1><p>Open the <b>shikhar</b> folder on this computer. You can then change lessons, questions, model answers and the text on the site. Saving changes the files in that folder; the live site changes after you upload it again.</p><button class="p" id="open">Open the shikhar folder</button><p id="sm" class="h" role="status"></p></div>
+<div id="ed" hidden><aside><button id="site">Site text and papers</button> <button id="add">New lesson</button><label for="find">Find a lesson</label><input id="find" type="search"><nav id="list" aria-label="Lessons"></nav></aside><main><div class="top"><h1 id="ti"></h1><button class="q" id="view">See on site</button><button class="q del" id="undo" hidden>Undo changes</button><button class="p" id="save" disabled>Save</button><p id="msg" role="status"></p></div><div id="form"></div></main></div>
+<script>
+(() => {
+const $ = s => document.querySelector(s), J = o => JSON.stringify(o), GN = { g: 'General knowledge', s: 'Nayab Subba Paper II', k: 'Kharidar written papers', n: 'Nayab Subba: administration', a: 'Nayab Subba: accounts, audit', r: 'Nayab Subba: revenue', j: 'Nayab Subba: justice', f: 'Nayab Subba: foreign service', e: 'Officer: English', o: 'Officer written papers', x: 'Officer: foreign service' };
+let dir, A = {}, site, cur = null, dirty = false;
+const el = (t, p = {}, ...k) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e; };
+const say = (t, bad) => { $('#msg').textContent = t; $('#msg').className = bad ? 'bad' : ''; };
+const touch = () => { dirty = true; $('#save').disabled = false; $('#undo').hidden = false; say('Not saved yet.'); };
+const sub = async (p, make) => { let d = dir; for (const x of p) d = await d.getDirectoryHandle(x, { create: !!make }); return d; };
+const write = async (path, text) => { const p = path.split('/'), f = p.pop(), h = await (await sub(p, true)).getFileHandle(f, { create: true }), w = await h.createWritable(); await w.write(text); await w.close(); };
+const read = async h => JSON.parse(await (await h.getFile()).text());
+
+$('#open').onclick = async () => {
+  if (!window.showDirectoryPicker) { $('#sm').textContent = 'This browser cannot save to a folder. Open this page in Chrome or Edge on a computer.'; return; }
+  try { dir = await showDirectoryPicker({ mode: 'readwrite' }); } catch (e) { return; }
+  let c; try { c = await sub(['content']); await c.getFileHandle('site.json'); } catch (e) { $('#sm').textContent = 'That is not the shikhar folder (no content/site.json inside). Choose the folder that contains edit.html.'; return; }
+  $('#sm').textContent = 'Opening lessons…';
+  try { for await (const [n, h] of c.entries()) if (n.endsWith('.json')) { const d = await read(h).catch(() => { throw Error(n); }); if (n === 'site.json') site = d; else A[d.id] = d; } } catch (e) { $('#sm').textContent = `Could not read ${e.message}. The file is damaged; restore it from the backup folder.`; return; }
+  $('#start').remove(); $('#ed').hidden = false; go('site');
+};
+
+/* ---------- saving ---------- */
+const problems = l => { const b = []; if (!l.n.trim()) b.push('The lesson needs a title.'); if (!l.cards.length) b.push('The lesson needs at least one part.');
+  l.cards.forEach((c, i) => { const w = `Part ${i + 1}`; if (!c.t.trim()) b.push(`${w}: add a title.`); if (!c.q.length) b.push(`${w}: add at least one question.`); if (c.model && !c.model.ans.trim()) b.push(`${w}: the model answer is empty.`);
+    c.q.forEach((q, j) => { const o = q.o.map(v => v.trim()); if (!q.q.trim()) b.push(`${w}, question ${j + 1}: write the question.`); if (o.includes('')) b.push(`${w}, question ${j + 1}: fill all four choices.`); else if (new Set(o).size < 4) b.push(`${w}, question ${j + 1}: two choices are the same.`); }); }); return b; };
+const clean = v => typeof v === 'string' ? v.trim() : Array.isArray(v) ? v.map(clean).filter(x => x !== '' && !(Array.isArray(x) && x.length && x.every(y => y === ''))) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, clean(x)])) : v;
+const index = () => { const ix = {}; let q = 0, m = 0; for (const id of Object.keys(A).sort()) { const c = A[id].cards, k = c.filter(z => z.model).length; ix[id] = { n: A[id].n, s: A[id].sum || '', c: c.map(z => z.t), m: k }; m += k; q += c.reduce((a, z) => a + z.q.length, 0); } return `window.INDEX=${J(ix)};window.TOTAL=${J({ l: Object.keys(ix).length, q, m })};`; };
+const backup = async name => { try { const f = await (await (await sub(['content'])).getFileHandle(name)).getFile(); await write(`backup/${name.replace('.json', '')}-${new Date().toISOString().slice(0, 19).replace(/:/g, '.')}.json`, await f.text()); } catch (e) { if (e.name !== 'NotFoundError') throw e; } };
+const saveSite = async () => { await backup('site.json'); await write('content/site.json', JSON.stringify(site, null, 1)); await write('data/site.js', `window.SITE=${J(site)};`); };
+async function save() {
+  if (cur !== 'site') { const b = problems(A[cur]); if (b.length) { say('Not saved:\n' + b.join('\n'), true); return false; } }
+  $('#save').disabled = true; say('Saving…');
+  try {
+    if (cur === 'site') await saveSite();
+    else { const l = clean(A[cur]); /* a copy: the form stays tied to A[cur] */ await backup(cur + '.json'); await write(`content/${cur}.json`, JSON.stringify(l, null, 1)); await write(`data/l/${cur}.js`, `LESSON(${J(l)});`); await write('data/index.js', index()); }
+    dirty = false; $('#undo').hidden = true; say('Saved. The old version is in the backup folder.'); list(); return true;
+  } catch (e) { $('#save').disabled = false; say('Could not save: ' + e.message, true); return false; }
+}
+$('#save').onclick = save;
+$('#undo').onclick = async () => { const id = cur; try { const d = await read(await (await sub(['content'])).getFileHandle(id + '.json')); if (id === 'site') site = d; else A[id] = d; } catch (e) { delete A[id]; cur = 'site'; } dirty = false; $('#undo').hidden = true; $('#save').disabled = true; form(); list(); say('Changes undone.'); };
+addEventListener('beforeunload', e => { if (dirty) e.preventDefault(); });
+addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); if (dirty) save(); } });
+
+/* ---------- form pieces ---------- */
+let uid = 0;
+const field = (name, o, k, big, hint) => { const id = 'f' + uid++, i = el(big ? 'textarea' : 'input', { id, value: o[k] ?? '' }); i.oninput = () => { o[k] = typeof o[k] === 'number' ? +i.value || 0 : i.value; touch(); }; if (typeof o[k] === 'number') i.type = 'number'; const l = el('label', { htmlFor: id }, name); if (hint) l.append(el('small', {}, ' ' + hint)); return el('div', {}, l, i); };
+const lines = (name, o, k, hint) => { const id = 'f' + uid++, i = el('textarea', { id, value: (o[k] || []).join('\n') }); i.oninput = () => { o[k] = i.value.split('\n'); touch(); }; return el('div', {}, el('label', { htmlFor: id }, name, el('small', {}, ' ' + (hint || 'one per line'))), i); };
+const btn = (t, f, c = '') => el('button', { type: 'button', className: c, onclick: f }, t);
+const redraw = f => { const y = $('main').scrollTop; touch(); f(); $('main').scrollTop = y; };
+const sure = (b, f) => { if (b.dataset.a) f(); else { b.dataset.a = 1; const t = b.textContent; b.textContent = 'Click again to delete'; setTimeout(() => { delete b.dataset.a; b.textContent = t; }, 3000); } };
+
+/* ---------- lesson form ---------- */
+const newQ = () => ({ q: '', o: ['', '', '', ''], a: 0, x: '', lv: 1 }), newC = () => ({ t: '', en: '', facts: [['', '']], pts: [], tip: '', q: [newQ()] });
+function card(l, c, i, open) {
+  const d = el('details', { className: 'c', open }), again = () => d.replaceWith(card(l, c, i, true)), s = el('summary', {}, `Part ${i + 1}: ${c.t || 'new part'}`);
+  d.append(s, field('Title', c, 't'), lines('Explanation', c, 'pts', 'one point per line'));
+  d.append(el('label', {}, 'Facts to remember')); c.facts.forEach((f, j) => { const a = el('input', { value: f[0], ariaLabel: 'Fact name' }), b = el('input', { value: f[1], ariaLabel: 'Fact value' }); a.oninput = () => { f[0] = a.value; touch(); }; b.oninput = () => { f[1] = b.value; touch(); }; d.append(el('div', { className: 'pair' }, a, b, btn('Delete', () => { c.facts.splice(j, 1); redraw(again); }, 'q del'))); });
+  d.append(el('div', { className: 'row' }, btn('Add a fact', () => { c.facts.push(['', '']); redraw(again); })), field('Common mistake', c, 'tip', 1, 'shown in red; can be empty'));
+  if (c.model) { const m = c.model; d.append(el('h2', { style: 'margin-top:26px' }, 'Model answer'), field('Exam question', m, 'q', 1), field('Marks', m, 'marks'), lines('Points the examiner looks for', m, 'outline'), field('Answer', m, 'ans', 1), el('div', { className: 'row' }, btn('Delete model answer', e => sure(e.target, () => { delete c.model; redraw(again); }), 'q del'))); }
+  else d.append(el('div', { className: 'row' }, btn('Add a model answer', () => { c.model = { q: '', marks: 5, outline: [], ans: '' }; redraw(again); })));
+  d.append(el('h2', { style: 'margin-top:26px' }, 'Questions'), el('p', { className: 'h' }, 'Select the circle beside the right answer. The site shuffles the choices.'));
+  c.q.forEach((q, j) => { const b = el('div', { className: 'qb' }, field(`Question ${j + 1}`, q, 'q', 1)), n = 'r' + uid++; if (q.p) b.append(field('Reading passage', q, 'p', 1));
+    q.o.forEach((v, z) => { const r = el('input', { type: 'radio', name: n, checked: q.a === z, ariaLabel: `Choice ${z + 1} is right` }), t = el('input', { value: v, ariaLabel: `Choice ${z + 1}` }); r.onchange = () => { q.a = z; touch(); }; t.oninput = () => { q.o[z] = t.value; touch(); }; b.append(el('div', { className: 'op' }, r, t)); });
+    b.append(field('Why it is right', q, 'x', 1), el('div', { className: 'row' }, btn('Delete question', e => sure(e.target, () => { c.q.splice(j, 1); redraw(again); }), 'q del'))); d.append(b); });
+  d.append(el('div', { className: 'row' }, btn('Add a question', () => { c.q.push(newQ()); redraw(again); }), btn('Delete this part', e => sure(e.target, () => { l.cards.splice(i, 1); redraw(() => form(-1)); }), 'q del')));
+  return d;
+}
+const places = () => { const p = []; for (const x of Object.values(site.exams)) x.w.forEach((w, i) => { const n = `${x.n}, paper ${i + 2}`; (w.parts || []).forEach(z => p.push([`${n}: ${z[0]}`, z[2]])); (w.groups || []).forEach(z => p.push([`${n}: ${z[1]}`, z[2]])); }); p.push(['General knowledge (all exams)', site.gk]); return p; };
+
+/* ---------- site form ---------- */
+const HN = { brand: ['Site name'], h1: ['Main headline', '{ } marks the highlighted words'], intro: ['Text under the headline'], photo: ['Photo caption'], pickTitle: ['Heading: choose an exam'], quizTitle: ['Heading: try a question'], quizText: ['Text: try a question'], answerTitle: ['Heading: model answer'], answerText: ['Text: model answer'], gkTitle: ['Heading: general knowledge'], gkText: ['Text: general knowledge'], footer: ['Footer, first text'], footer2: ['Footer, second text'] };
+const order = (name, arr, redo) => { const s = el('details', { className: 'c' }, el('summary', {}, `${name} (${arr.filter(i => A[i]).length})`)); arr.forEach((id, i) => { if (!A[id]) return; s.append(el('div', { className: 'row' }, el('span', { style: 'flex:1 1 220px' }, A[id].n), btn('Up', () => { if (i) { arr.splice(i - 1, 0, arr.splice(i, 1)[0]); redraw(redo); } }, 'q'), btn('Remove', () => { arr.splice(i, 1); redraw(redo); }, 'q del'))); });
+  const p = el('select', { ariaLabel: 'Add a lesson to ' + name }, el('option', { value: '' }, 'Add a lesson here…'), ...Object.keys(A).sort().filter(i => !arr.includes(i)).map(i => el('option', { value: i }, A[i].n))); p.onchange = () => { arr.push(p.value); redraw(redo); }; s.append(el('div', { className: 'row' }, p)); return s; };
+function siteForm() {
+  const f = el('fieldset', {}, el('legend', {}, 'Home page')); for (const k in HN) f.append(field(HN[k][0], site.home, k, site.home[k].length > 50, HN[k][1])); const out = [f];
+  for (const x of Object.values(site.exams)) { const e = el('fieldset', {}, el('legend', {}, x.n), field('Name', x, 'n'), field('Level', x, 'lv'), field('Red handwritten note', x, 'nb'), field('First paper details', x, 'p1')); x.st.forEach(s => e.append(field(`${s[1]}: note`, s, 2))); x.w.forEach((w, i) => { e.append(el('h2', { style: 'margin-top:26px' }, `Paper ${i + 2}`), field('Title', w, 't'), field('Details', w, 'i')); (w.parts || w.groups).forEach(z => e.append(order(w.parts ? z[0] : z[1], z[2], () => form()))); }); out.push(e); }
+  return out;
+}
+
+/* ---------- screens ---------- */
+function form(open = 0) {
+  const b = $('#form'); if (cur === 'site') { $('#ti').textContent = 'Site text and papers'; const was = [...b.querySelectorAll('details')].map(d => d.open); b.replaceChildren(...siteForm()); [...b.querySelectorAll('details')].forEach((d, i) => { d.open = !!was[i]; }); return; }
+  const l = A[cur]; $('#ti').textContent = l.n || 'New lesson';
+  b.replaceChildren(field('Lesson title', l, 'n'), field('One-line summary', l, 'sum', 1), field('Facts are correct up to', l, 'asof', 0, 'for example 2083-09'), lines('Sources', l, 'src', 'one web address per line'), ...l.cards.map((c, i) => card(l, c, i, i === open)), el('div', { className: 'row' }, btn('Add a part', () => { l.cards.push(newC()); redraw(() => form(l.cards.length - 1)); })));
+}
+function list() { const q = $('#find').value.trim().toLowerCase(), n = $('#list'), g = {}; for (const id of Object.keys(A).sort()) if (!q || (A[id].n + ' ' + (A[id].en || '') + ' ' + A[id].cards.map(c => c.t).join(' ')).toLowerCase().includes(q)) (g[id[0]] = g[id[0]] || []).push(id);
+  n.replaceChildren(...Object.keys(GN).filter(k => g[k]).flatMap(k => [el('h3', {}, GN[k]), ...g[k].map(id => el('a', { href: '#', className: id === cur ? 'on' : '', onclick: e => { e.preventDefault(); go(id); } }, A[id].n || 'New lesson'))])); if (!n.children.length) n.append(el('p', { className: 'h' }, 'No lesson matches.')); }
+async function go(id) { if (id === cur) return; if (dirty && !await save()) return; cur = id; form(); list(); $('main').scrollTop = 0; $('#save').disabled = true; say(''); }
+$('#find').oninput = list; $('#site').onclick = () => go('site');
+$('#view').onclick = async () => { if (dirty && !await save()) return; const k = Object.keys(site.exams).find(k => J(site.exams[k]).includes(`"${cur}"`)) || 'n'; open(cur === 'site' ? 'index.html' : `index.html#l/${k}/${cur}/0`, 'shikhar'); };
+$('#add').onclick = async () => { if (dirty && !await save()) return; cur = null; list(); $('#ti').textContent = 'New lesson'; say(''); $('#save').disabled = true; const p = places(), s = el('select', { id: 'pl' }, ...p.map((z, i) => el('option', { value: i }, z[0]))), t = el('input', { id: 'nt' });
+  $('#form').replaceChildren(el('label', { htmlFor: 'nt' }, 'Lesson title'), t, el('label', { htmlFor: 'pl' }, 'Where it belongs'), s, el('div', { className: 'row' }, btn('Create lesson', async () => {
+    if (!t.value.trim()) { say('Write a title first.', true); return; } const arr = p[s.value][1], last = arr[arr.length - 1] || 'k', used = new Set([...Object.keys(A), ...places().flatMap(z => z[1])]); let n = 1; const nid = () => last[0] + String(n).padStart(2, '0'); while (used.has(nid())) n++; const id = nid();
+    const c = newC(); c.t = t.value.trim(); A[id] = { id, unit: '', n: t.value.trim(), en: '', sum: '', asof: '', src: [], cards: [c] }; arr.push(id); try { await saveSite(); } catch (e) { say('Could not save: ' + e.message, true); return; } cur = id; form(); list(); touch(); }, 'p'))); t.focus(); };
+})();
+</script>
+</body>
+</html>

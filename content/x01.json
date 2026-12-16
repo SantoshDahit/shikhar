@@ -1,0 +1,416 @@
+{
+ "id": "x01",
+ "unit": "IV-A, B, C",
+ "n": "Foreign Service Extra Paper I: Essay, Translation and Comprehension",
+ "en": "Officer, Extra Paper I (English Language), Sections A to C",
+ "sum": "An officer's English is judged on control: one clear argument in the essay, every idea kept in translation, and answers that explain instead of copying.",
+ "asof": "2083-09",
+ "src": [
+  "https://www.un.org/depts/los/convention_agreements/texts/unclos/part10.htm",
+  "https://kathmandupost.com/national/2026/10/28/members-push-to-revive-saarc-but-india-holds-firm-1793201957"
+ ],
+ "cards": [
+  {
+   "t": "The 20-mark essay",
+   "en": "Section A: essay of 800-1,000 words",
+   "facts": [
+    [
+     "What is asked",
+     "One essay, 800-1,000 words, 20 marks; must \"reveal originality and creativity\""
+    ],
+    [
+     "Time",
+     "About 45 minutes: 8 to plan, 33 to write, 4 to check"
+    ],
+    [
+     "Introduction",
+     "80-120 words: a scene, fact or question, then your thesis"
+    ],
+    [
+     "Body",
+     "5 to 7 paragraphs of 90-130 words; one idea each"
+    ],
+    [
+     "Counter-argument",
+     "One paragraph: state the opposite view fairly, then answer it"
+    ],
+    [
+     "Conclusion",
+     "80-100 words: return to the opening, do not repeat the list"
+    ],
+    [
+     "Thesis (मुख्य दाबी)",
+     "One sentence that says what you will prove"
+    ],
+    [
+     "Length check",
+     "Count the words in one full line of yours, then count lines"
+    ]
+   ],
+   "pts": [
+    "The syllabus gives sample topics on technology, cultural traditions and diplomacy as negotiation. They ask for a view with examples, not for a list of advantages and disadvantages.",
+    "Originality does not mean strange opinions. It means your own example, your own comparison and your own order. A small story from Nepali life, used with purpose, is more original than a famous quotation.",
+    "Write the thesis on the rough sheet before anything else. If you cannot write it in one sentence, you do not yet know what the essay is about.",
+    "Each body paragraph should answer \"so what?\" in its last sentence. That sentence ties the example to the thesis and makes the essay read as one argument.",
+    "Vary sentence length. Two long sentences followed by a short one sound natural. Five long ones in a row lose the reader.",
+    "Use only facts you are sure of. A wrong date in an essay on diplomacy is noticed at once; a correct example without a date does no harm."
+   ],
+   "tip": "Many candidates write the first 400 words on definitions and history and then rush the argument. Keep definition to one short paragraph.",
+   "model": {
+    "q": "Diplomacy is nothing other than a process of negotiation. Discuss with modern examples. (800-1,000 words)",
+    "marks": 20,
+    "outline": [
+     "Opening scene that carries the idea",
+     "Thesis in the second paragraph",
+     "Three examples, one of them a failure",
+     "What makes negotiation succeed",
+     "Counter-argument answered",
+     "Nepal, then a closing that returns to the opening"
+    ],
+    "ans": "Two neighbours once quarrelled over a mango tree that stood between their fields. One could have cut it down. Instead they agreed that one would take the fruit from the eastern branches and the other from the western. Nobody called it diplomacy, but it was. Each man wanted something, neither could have everything, and both had to live side by side the next morning. Nations are in the same position, only the tree is larger.\nDiplomacy is the conduct of relations between states through negotiation. The word \"negotiation\" deserves attention, because it separates diplomacy from two things often confused with it. It is not surrender, for a negotiator comes to the table with interests to defend. It is also not victory, for an agreement that leaves one side humiliated seldom survives. In my view diplomacy is the search for an arrangement that each side can explain to its own people without shame. Modern examples, both successful and unsuccessful, support this view.\nConsider first the Paris Agreement on climate change, adopted in 2015. Earlier efforts had divided the world into countries with duties and countries without them, and large emitters stayed outside or walked away. The negotiators in Paris tried another method. Each country would announce its own contribution, and all would report on their progress. Critics rightly say that the promises are too small. Yet almost every nation in the world accepted the framework, because it left room for different capacities. Negotiation did not produce perfection. It produced a table at which nearly everyone is still sitting, and the pressure to do more can now be applied inside the room.\nThe second example is closer to home. Nepal's armed conflict ended with the Comprehensive Peace Accord of November 2006. It was a domestic agreement, not a treaty between states, but the skills were the same. Each side gave up something it had once called impossible to give up. The state accepted deep political change; the rebels accepted elections and the supervision of their weapons. The United Nations was invited to watch the arms and the armies, because a third party can be trusted when the two sides do not yet trust each other. The lesson is that timing matters. Proposals that are refused when each party hopes to win may be accepted when both understand that neither can.\nFailure also teaches. The South Asian Association for Regional Cooperation has not held a summit since the one in Kathmandu in November 2014. Its members share rivers, languages, songs and disasters, and they would gain from trading with one another. But decisions require unanimity, and quarrels between the two largest members have closed the door for all eight. Here the absence of negotiation has a price that no one prints on a bill: costly goods, slow visas, and rescue teams that are not planned together. When states stop talking, their problems do not stop. They only lose the place where they could be solved.\nWhat, then, makes negotiation succeed? Preparation comes first. A delegation that does not know its own figures will be ruled by those of the other side. Patience comes next. The Law of the Sea Convention of 1982, which protects the right of landlocked countries to reach the sea, took about nine years of conference work. The third quality is the ability to see the interest behind the demand. A country that demands a certain road may really be asking for a reliable route to the sea, and there may be more than one way to provide it. Last comes honesty. A clever trick may win one agreement, but it makes the next one harder.\nSome people argue that diplomacy is only decoration and that power decides everything. The argument has weight. Strong states do ignore rules when they feel like it, and small states suffer for it. However, even the strong return to the table in the end. Armies can occupy land, but they cannot make a border peaceful, open a market or stop a virus. Every ceasefire has to be written by someone, and those who write it are negotiators. Power may decide who speaks loudest; it cannot decide that nobody else will speak.\nFor Nepal this discussion is not academic. We live between two very large neighbours, our goods reach the sea through another country, and millions of our citizens work under foreign laws. We cannot threaten anyone, and we should not wish to. What we can do is to prepare better than others expect, to speak with one voice at home, and to keep every promise we make abroad. A small country that is known to be reliable is heard more attentively than its size would suggest.\nThe two neighbours with the mango tree did not become close friends. They still complained about fallen leaves. But the tree lived, the fruit was shared, and their children grew up without a fence of hatred between the fields. Diplomacy at its best achieves something of this kind. It does not remove differences from the world. It finds a way to live with them, and then it meets again next season to repair what has broken."
+   },
+   "q": [
+    {
+     "q": "Which sentence is the best thesis for an essay on social media and society?",
+     "o": [
+      "Social media is used by many people of all ages in every country today.",
+      "This essay will discuss the meaning, types and uses of social media.",
+      "Social media gives everyone a voice, but it weakens the habit of listening.",
+      "What is social media?"
+     ],
+     "a": 2,
+     "x": "It makes a claim that can be argued and developed, while the others only name the topic.",
+     "lv": 2
+    },
+    {
+     "q": "Where does a counter-argument work best in an essay?",
+     "o": [
+      "After your main points, followed by your answer to it",
+      "In the title",
+      "After the conclusion",
+      "Nowhere, because it weakens the essay"
+     ],
+     "a": 0,
+     "x": "Stating the opposite view fairly and then answering it makes the argument stronger.",
+     "lv": 1
+    },
+    {
+     "q": "An essay ends by returning to the story with which it began. This technique mainly",
+     "o": [
+      "increases the word count",
+      "repeats the thesis word for word",
+      "introduces a new argument",
+      "gives the essay a sense of completeness"
+     ],
+     "a": 3,
+     "x": "The reader sees the opening in a new light, so the essay feels finished.",
+     "lv": 2
+    }
+   ]
+  },
+  {
+   "t": "English to Nepali translation",
+   "en": "Section B: 200-250 words, 15 marks",
+   "facts": [
+    [
+     "What is asked",
+     "Translate 200-250 words \"without losing the sense and spirit\"; 15 marks"
+    ],
+    [
+     "Sense",
+     "भाव: every idea is present"
+    ],
+    [
+     "Spirit",
+     "मर्म र शैली: formal stays formal, gentle irony stays gentle"
+    ],
+    [
+     "negotiator",
+     "वार्ताकार"
+    ],
+    [
+     "counterpart",
+     "समकक्षी"
+    ],
+    [
+     "draft",
+     "मस्यौदा"
+    ],
+    [
+     "settlement",
+     "समाधान, टुङ्गो"
+    ],
+    [
+     "representative",
+     "प्रतिनिधि"
+    ],
+    [
+     "to undo",
+     "खेर फाल्नु, उल्ट्याउनु"
+    ],
+    [
+     "lasting",
+     "दिगो"
+    ]
+   ],
+   "pts": [
+    "Change the order. English puts the verb after the subject; Nepali puts it at the end. A Nepali sentence with an English skeleton is the most common fault in this question.",
+    "Break long relative clauses. \"A promise made by its representative must be a promise that the government is able to keep\" can stay as one sentence because it is short. If a clause has two \"which\" in it, make two sentences.",
+    "Choose the Nepali word an educated reader uses, not the heaviest Sanskrit word. \"वार्ता\" and \"सहमति\" are natural; a rare word makes the reader stop.",
+    "Do not turn every \"you\", \"it\" and \"they\" into a pronoun. Nepali often drops the subject when it is clear.",
+    "Keep spelling by current standard rules. Check ह्रस्व-दीर्घ, and place the पूर्णविराम (।), not a full stop."
+   ],
+   "tip": "\"Information travels faster than judgement\" is not about a court decision. Here judgement means विवेक. Choosing फैसला for it changes the whole idea.",
+   "model": {
+    "q": "Translate the following passage into Nepali without losing its sense and spirit: Diplomacy is often imagined as a world of flags, banquets and polite smiles. In reality it is slow and demanding work. A negotiator spends months reading old agreements, consulting experts and measuring every word of a draft. One misplaced comma can create a dispute that lasts for decades.\nFor a small country, this patience is even more important. It cannot rely on the size of its army or its market. Its strength lies in the clarity of its arguments, the quality of its evidence and the trust it has earned over the years. A promise made by its representative must therefore be a promise that the government at home is able to keep.\nTechnology has changed the speed of diplomacy, but not its nature. A foreign minister can now speak to a counterpart on a screen within minutes, and a careless message on social media can undo the work of a year. Information travels faster than judgement. The modern diplomat must be quick enough to respond and wise enough to wait.\nAbove all, diplomacy is the art of understanding the other side. Those who listen only to themselves may win an argument, but they rarely win an agreement. A lasting settlement is one that both parties can defend before their own people. It does not humiliate anyone, and it leaves the door open for the next conversation.",
+    "marks": 15,
+    "outline": [
+     "No idea left out in any paragraph",
+     "Nepali word order, verb at the end",
+     "judgement = विवेक; counterpart = समकक्षी",
+     "Contrast sentences kept sharp",
+     "Natural and formal Nepali"
+    ],
+    "ans": "कूटनीतिलाई प्रायः झन्डा, भोज र शिष्ट मुस्कानको संसार ठानिन्छ। वास्तवमा यो ढिलो र निकै मिहिनेत लाग्ने काम हो। वार्ताकारले पुराना सम्झौता पढ्न, विज्ञहरूसँग परामर्श गर्न र मस्यौदाको एक-एक शब्द तौलन महिनौँ खर्चन्छ। एउटा अल्पविराम गलत ठाउँमा पर्दा दशकौँसम्म चल्ने विवाद जन्मन सक्छ।\nसानो मुलुकका लागि यस्तो धैर्य अझ महत्त्वपूर्ण हुन्छ। ऊ आफ्नो सेना वा बजारको आकारमा भर पर्न सक्दैन। उसको शक्ति तर्कको स्पष्टता, प्रमाणको गुणस्तर र वर्षौँदेखि आर्जन गरेको विश्वासमा हुन्छ। त्यसैले उसका प्रतिनिधिले गरेको वाचा स्वदेशको सरकारले पूरा गर्न सक्ने वाचा हुनुपर्छ।\nप्रविधिले कूटनीतिको गति बदलेको छ, स्वभाव भने बदलेको छैन। अहिले परराष्ट्रमन्त्रीले केही मिनेटमै आफ्ना समकक्षीसँग पर्दामा कुरा गर्न सक्छन्। सामाजिक सञ्जालमा राखिएको एउटा हेलचेक्य्राइँपूर्ण सन्देशले वर्ष दिनको मिहिनेत खेर फाल्न पनि सक्छ। सूचना विवेकभन्दा छिटो दौडन्छ। आधुनिक कूटनीतिज्ञ जवाफ दिन पर्याप्त छिटो र पर्खन पर्याप्त बुद्धिमान् हुनुपर्छ।\nसबैभन्दा ठूलो कुरा, कूटनीति अर्को पक्षलाई बुझ्ने कला हो। आफ्नै कुरा मात्र सुन्नेले बहस जित्ला, तर सहमति विरलै जित्छ। दुवै पक्षले आ-आफ्ना जनतासामु पुष्टि गर्न सक्ने समाधान नै दिगो हुन्छ। त्यस्तो समाधानले कसैलाई अपमानित गर्दैन र अर्को संवादका लागि ढोका खुला राख्छ।"
+   },
+   "q": [
+    {
+     "q": "The best Nepali translation of \"The two sides agreed in principle\" is",
+     "o": [
+      "दुई पक्षले सिद्धान्त पढे।",
+      "दुवै पक्ष सैद्धान्तिक रूपमा सहमत भए।",
+      "दुवै पक्ष प्रधानाध्यापकसँग सहमत भए।",
+      "दुई पक्षबीच सिद्धान्त मिलेन।"
+     ],
+     "a": 1,
+     "x": "\"In principle\" means agreement on the basic idea while details remain, which is \"सैद्धान्तिक रूपमा\".",
+     "lv": 2
+    },
+    {
+     "q": "In the passage, \"counterpart\" means",
+     "o": [
+      "समकक्षी",
+      "प्रतिपक्षी",
+      "सहायक",
+      "उत्तराधिकारी"
+     ],
+     "a": 0,
+     "x": "A counterpart is a person holding the same post in another country, hence समकक्षी.",
+     "lv": 1
+    },
+    {
+     "q": "\"The talks broke down\" is best translated as",
+     "o": [
+      "कुराकानी तल झर्‍यो।",
+      "वार्ताका कारण गाडी बिग्रियो।",
+      "वार्ता भङ्ग भयो।",
+      "वार्ता सकारात्मक रह्यो।"
+     ],
+     "a": 2,
+     "x": "\"Break down\" used for talks means they failed and stopped, which is \"भङ्ग हुनु\".",
+     "lv": 2
+    }
+   ]
+  },
+  {
+   "t": "Nepali to English translation",
+   "en": "Section B: 200-250 words, 15 marks",
+   "facts": [
+    [
+     "What is asked",
+     "Translate 200-250 words; 15 marks"
+    ],
+    [
+     "वैदेशिक रोजगारी",
+     "foreign employment"
+    ],
+    [
+     "विप्रेषण",
+     "remittance"
+    ],
+    [
+     "विदेशी मुद्रा सञ्चिति",
+     "foreign exchange reserves"
+    ],
+    [
+     "राहदानी",
+     "passport"
+    ],
+    [
+     "दूतावास",
+     "embassy"
+    ],
+    [
+     "श्रम सम्झौता",
+     "labour agreement"
+    ],
+    [
+     "सहुलियत ऋण",
+     "concessional loan"
+    ],
+    [
+     "बाँझो",
+     "fallow, uncultivated"
+    ],
+    [
+     "बाध्यता / रोजाइ",
+     "compulsion / choice"
+    ]
+   ],
+   "pts": [
+    "Images need care. \"चुलो बलेको छ\" literally means the stove is lit. \"The kitchen fire burns on money sent from abroad\" keeps the picture. \"Families live on remittance\" gives the sense but loses the spirit.",
+    "\"मलामी\" has no single English word. Explain it in the sentence itself: \"people to join a funeral procession\". Do not leave it in Nepali without explanation.",
+    "Nepali \"समेत\" adds force. English does it with \"even\": \"not even allowed to keep their own passports\".",
+    "Choose one form of English and keep to it. If you write \"labour\" and \"programme\", do not write \"center\" three lines later.",
+    "When a Nepali paragraph repeats \"सकेको छैन\" or \"हुनुपर्छ\", vary the English slightly: have not been able to, should, need to. But do not change the strength of the statement."
+   ],
+   "tip": "\"खेत बाँझो छ\" does not mean \"the field is barren\". Barren land cannot produce; this land can, but nobody is farming it. \"Fallow\" or \"uncultivated\" is right.",
+   "model": {
+    "q": "Translate the following passage into English without losing its sense and spirit: वैदेशिक रोजगारी नेपाली समाजको यथार्थ बनिसकेको छ। गाउँका धेरै घरको चुलो विदेशबाट आएको पैसाले बलेको छ। छोराछोरी राम्रा विद्यालयमा पढ्न पाएका छन्, खरका छाना टिनमा फेरिएका छन्। विप्रेषणले देशको विदेशी मुद्रा सञ्चितिलाई बलियो बनाएको छ र आयात धान्न सघाएको छ। तर यस चित्रको अर्को पाटो पनि छ। खेत बाँझो छ, वृद्ध बाबुआमा एक्लै छन् र गाउँमा मलामी जाने मानिस समेत भेटिन मुस्किल छ।\nविदेशमा काम गर्ने नेपालीको सुरक्षा राज्यको जिम्मेवारी हो। कतिपय श्रमिक सम्झौताअनुसारको तलब पाउँदैनन्, कतिपयले राहदानीसमेत आफ्नो हातमा राख्न पाउँदैनन्। कोही दलालको झुटो आश्वासनमा परेर भनिएको भन्दा फरक काम गर्न बाध्य हुन्छन्। यस्ता बेला उनीहरूले सबैभन्दा पहिले सम्झने ठाउँ नेपाली दूतावास हो। तर कर्मचारी कम र काम धेरै हुँदा दूतावासले चाहेजति सेवा दिन सकेको छैन। परिवारले महिनौँसम्म खबर नपाउने घटना पनि हुन्छन्।\nत्यसैले समस्या रोजगारीमा होइन, यसको व्यवस्थापनमा छ। सरकारले श्रम सम्झौता गर्दा सङ्ख्याभन्दा सुरक्षालाई प्राथमिकता दिनुपर्छ। जाने मानिसलाई भाषा र सीप सिकाउनुपर्छ, ठग्ने दलाललाई कारबाही गर्नुपर्छ। फर्केर आउनेलाई उद्यम सुरु गर्न सहुलियत ऋण र बजारको सुनिश्चितता चाहिन्छ। विदेशमा सिकेको सीप स्वदेशमै प्रयोग गर्ने वातावरण बन्यो भने मात्र यो पीडाको कथा समृद्धिको कथामा बदलिन सक्छ। युवाले बाध्यताले होइन, रोजाइले विदेश जाने दिन ल्याउनु नै हाम्रो साझा लक्ष्य हुनुपर्छ। त्यो दिन भाषणले होइन, स्वदेशमै सिर्जना भएका इज्जतिला र भरपर्दा रोजगारीले ल्याउनेछ।",
+    "marks": 15,
+    "outline": [
+     "Images kept: kitchen fire, roofs, funeral procession",
+     "Terms: remittances, reserves, concessional loan",
+     "\"समेत\" shown by \"even\"",
+     "Priority of safety over numbers stated clearly",
+     "Same spelling system throughout"
+    ],
+    "ans": "Foreign employment has become a reality of Nepali society. In many village homes, the kitchen fire burns on money sent from abroad. Children have been able to study in good schools, and thatched roofs have given way to tin. Remittances have strengthened the country's foreign exchange reserves and helped it to pay for imports. But there is another side to this picture. Fields lie fallow, elderly parents live alone, and it is hard to find people in the village even to join a funeral procession.\nThe safety of Nepalis working abroad is the responsibility of the state. Some workers do not receive the wages promised in their contracts, and some are not even allowed to keep their own passports. Others, deceived by the false promises of agents, are forced to do work different from what they were told. At such times the first place they think of is the Nepali embassy. However, with few staff and much work, embassies have not been able to provide as much service as they would like. There are also cases in which families receive no news for months.\nThe problem therefore lies not in foreign employment but in its management. When signing labour agreements, the government should give priority to safety over numbers. Those who are leaving should be taught languages and skills, and action should be taken against agents who cheat them. Those who return need concessional loans and an assured market to start an enterprise. Only if conditions are created for using at home the skills learned abroad can this story of pain turn into a story of prosperity. Our common goal should be to bring the day when young people go abroad by choice and not out of compulsion. That day will be brought not by speeches but by decent and reliable jobs created in our own country."
+   },
+   "q": [
+    {
+     "q": "The best translation of \"सरकारले सङ्ख्याभन्दा सुरक्षालाई प्राथमिकता दिनुपर्छ\" is",
+     "o": [
+      "The government should count the security.",
+      "The government should give numbers more than safety.",
+      "The government must number its priorities safely.",
+      "The government should give priority to safety over numbers."
+     ],
+     "a": 3,
+     "x": "\"भन्दा ... लाई प्राथमिकता\" is expressed by \"give priority to A over B\", with safety as A.",
+     "lv": 2
+    },
+    {
+     "q": "\"सहुलियत ऋण\" in English is a",
+     "o": [
+      "bad loan",
+      "concessional loan",
+      "foreign grant",
+      "loan waiver"
+     ],
+     "a": 1,
+     "x": "A loan on easier terms than the market is a concessional loan; a waiver cancels the debt.",
+     "lv": 1
+    },
+    {
+     "q": "Choose the best English for \"उनीहरूले तलब समेत पाएनन्।\"",
+     "o": [
+      "They did not even receive their wages.",
+      "They received even wages.",
+      "They did not receive wages together.",
+      "They even did not salary."
+     ],
+     "a": 0,
+     "x": "\"समेत\" adds emphasis to what was denied, and \"even\" placed before the verb carries it.",
+     "lv": 2
+    }
+   ]
+  },
+  {
+   "t": "Comprehension of a long passage",
+   "en": "Section C: passage of about 500 words, five questions of 3 marks",
+   "facts": [
+    [
+     "What is asked",
+     "One passage of about 500 words; 5 questions × 3 marks = 15"
+    ],
+    [
+     "Time",
+     "About 25 minutes"
+    ],
+    [
+     "A 3-mark answer",
+     "Two to four sentences: point, support, link to the question"
+    ],
+    [
+     "\"Explain the statement\"",
+     "Say what it means, then why the writer says it"
+    ],
+    [
+     "\"What is the writer's attitude?\"",
+     "Name it (cautious, hopeful) and prove it from a phrase"
+    ],
+    [
+     "\"Do you agree?\"",
+     "Give the passage's view first, then yours with a reason"
+    ],
+    [
+     "Reference words",
+     "this, such, the former, the latter: find what they point to"
+    ],
+    [
+     "Tone words",
+     "tempting, merely, though: they show what the writer really thinks"
+    ]
+   ],
+   "pts": [
+    "Read once for the whole argument and write four or five words beside each paragraph. In the passage below these could be: rivers become political; war claim is wrong; unfair treaties; small acts build trust; flexible treaties.",
+    "A 3-mark question usually has two parts, even when it looks like one. Underline the question words before answering.",
+    "Separate what the writer says from what the writer reports. \"It is tempting to predict...\" introduces a view that the writer is about to reject.",
+    "Quote only a few words when the exact phrase matters, and then explain it. A quotation alone is not an answer.",
+    "If a question asks for your opinion, give it briefly and tie it to the passage. A Nepali example is welcome here, but nowhere else."
+   ],
+   "tip": "Candidates quote \"the wars of the future will be fought over water\" as the writer's opinion. The next sentence shows that the writer disagrees.",
+   "model": {
+    "q": "Read the passage and answer the questions. \"For most of history, rivers were treated as gifts of nature that needed no negotiation. Villages settled along the banks, boats carried goods downstream, and no one asked who owned the water. The question of ownership appeared only when engineers learned to store rivers and to turn them from their natural course. A dam in one country could now decide whether a farmer in another had a good harvest. Water became a matter for diplomats.\nIt is tempting to predict that the wars of the future will be fought over water. The claim makes a fine headline, but the record tells a different story. States that share rivers have quarrelled often and bitterly, yet they have signed far more agreements than they have fought battles. The reason is simple. A river cannot be captured and carried home. Whoever lives upstream today will still have neighbours downstream tomorrow, and both know it. Geography forces them to keep talking even when they would prefer to turn away.\nThis does not mean that the agreements are always good. Many were drafted when one side had better engineers, better lawyers and more complete data than the other. The weaker party signed what was placed before it and discovered the cost only when the canals were full. Resentment of this kind lasts longer than concrete. Decades later, a fair proposal may be rejected simply because an unfair one is still remembered. In such cases the real obstacle is not the shortage of water but the shortage of trust.\nTrust can be rebuilt, though rarely by speeches. It begins with small and almost boring acts: exchanging rainfall data on time, allowing joint inspection of embankments, warning villages downstream before gates are opened. None of these makes news, and none requires a summit. Officials at district level can often do them better than ministers can, because they know the river and they know one another by name. Yet each of them shows that the other side can be relied upon, and a government that receives accurate figures in July is more willing to sign an agreement in December.\nClimate change has made such habits urgent. Glaciers are retreating, monsoons arrive late and leave violently, and treaties based on the average flow of the past century are losing their meaning, because the average itself is disappearing. An agreement that fixes a quantity for ever may soon promise water that does not exist. What the future needs is not a perfect formula but a flexible arrangement: one that shares benefits such as electricity, flood control and navigation instead of merely dividing cubic metres, and one that is reviewed at regular intervals without either side calling the review a betrayal. The wisest treaty is therefore not the one that answers every question, but the one that keeps the parties at the table when a new question arises.\" (a) Why did rivers become a matter for diplomats? (b) Why does the writer reject the prediction of water wars? (c) \"Resentment of this kind lasts longer than concrete.\" Explain. (d) How can trust be rebuilt between states that share a river? (e) What kind of treaty does the writer recommend for the future, and why?",
+    "marks": 15,
+    "outline": [
+     "Two to four sentences each",
+     "Both reason and result given",
+     "Figurative line explained in plain words",
+     "Small acts named, not only \"trust\"",
+     "Own words"
+    ],
+    "ans": "(a) Rivers became a matter for diplomats when engineers learned to store and divert water. After that, a dam built in one country could affect the harvest of farmers in another. Since one state's action could now harm or help its neighbour, agreement between governments became necessary.\n(b) The writer rejects it because history shows otherwise. States that share rivers have quarrelled, but they have made many more agreements than wars. A river cannot be carried away, and the neighbours remain where they are, so geography itself pushes them back to negotiation.\n(c) The \"concrete\" stands for dams and canals. The writer means that the bitterness created by an unfair agreement may remain even after the structures have grown old. Because of that memory, a later proposal may be refused even if it is fair. The real difficulty is then lack of trust, not lack of water.\n(d) Trust is rebuilt by small and regular acts, not by speeches. The passage mentions sharing rainfall data on time, joint inspection of embankments and warning people downstream before gates are opened. Such acts prove that the other side is reliable and prepare the ground for larger agreements.\n(e) The writer recommends a flexible treaty that shares benefits, such as electricity and flood control, and is reviewed at regular intervals. Climate change is altering the flow of rivers, so a fixed quantity based on past averages may become impossible to supply. A treaty should therefore keep the parties talking when new problems appear."
+   },
+   "q": [
+    {
+     "q": "In the passage on shared rivers, \"It is tempting to predict that the wars of the future will be fought over water\" introduces a view that the writer",
+     "o": [
+      "proves with figures",
+      "goes on to question",
+      "holds strongly",
+      "takes from a treaty"
+     ],
+     "a": 1,
+     "x": "The next sentence says the record tells a different story, so the writer is rejecting the view.",
+     "lv": 2
+    },
+    {
+     "q": "According to the passage, treaties based on average flow are losing their meaning because",
+     "o": [
+      "engineers are careless",
+      "countries refuse to share data",
+      "rivers have no owners",
+      "climate change is making past averages unreliable"
+     ],
+     "a": 3,
+     "x": "The writer says the average itself is disappearing as glaciers retreat and monsoons change.",
+     "lv": 1
+    },
+    {
+     "q": "Which best states the main idea of the passage?",
+     "o": [
+      "Upstream states own the rivers and may use them freely.",
+      "Dams should not be built because they always cause war.",
+      "Cooperation on rivers depends on trust and on flexible agreements.",
+      "Data on rainfall is boring."
+     ],
+     "a": 2,
+     "x": "The argument moves from quarrels over water to trust and ends with flexible, reviewed arrangements.",
+     "lv": 2
+    }
+   ]
+  }
+ ]
+}

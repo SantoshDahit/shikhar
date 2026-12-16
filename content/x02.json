@@ -1,0 +1,409 @@
+{
+ "id": "x02",
+ "unit": "IV-C, D",
+ "n": "Foreign Service Extra Paper I: Précis and Diplomatic Correspondence",
+ "en": "Officer, Extra Paper I (English Language), précis and Section D",
+ "sum": "Each diplomatic form has a fixed opening, voice and close: learn the frame, then fill it with exact facts.",
+ "asof": "2083-09",
+ "src": [
+  "https://legal.un.org/ilc/texts/instruments/english/conventions/9_2_1963.pdf",
+  "https://legal.un.org/ilc/texts/instruments/english/conventions/9_1_1961.pdf"
+ ],
+ "cards": [
+  {
+   "t": "Précis writing",
+   "en": "Section C: précis of a 450-500 word passage in one third",
+   "facts": [
+    [
+     "What is asked",
+     "Précis (सारांश) of a passage of 450-500 words in one third of its length; 15 marks"
+    ],
+    [
+     "Length",
+     "One third: a 450-word passage needs about 150 words"
+    ],
+    [
+     "Title",
+     "Short phrase that gives the main idea"
+    ],
+    [
+     "Person and tense",
+     "Third person, normally the tense of the original"
+    ],
+    [
+     "Leave out",
+     "Examples, repetition, quotations, figures of speech"
+    ],
+    [
+     "Keep",
+     "Main claim, main reasons, conclusion, in the original order"
+    ],
+    [
+     "Step 1-2",
+     "Read twice; write the point of each paragraph in 8-10 words"
+    ],
+    [
+     "Step 3-4",
+     "Join the points in your own sentences; then cut to length"
+    ],
+    [
+     "At the end",
+     "Write the number of words in brackets if the paper asks for it"
+    ]
+   ],
+   "pts": [
+    "Count first. Find the number of words in the passage, divide by three, and write the target at the top of your rough page.",
+    "A précis is not a comment. Do not add your opinion, and do not write \"the author says\" in every sentence.",
+    "Replace a list with one general word. \"Hospitals, funerals and tea\" becomes \"personal contact\".",
+    "Turn clauses into phrases. \"Because they are under pressure to save money\" can be \"to save money\". Small cuts like this bring a draft from 190 words to 160.",
+    "Balance the space. If the passage gives two paragraphs to the defence of embassies, your précis should not spend two thirds of its length on the criticism."
+   ],
+   "tip": "Candidates copy one sentence from each paragraph and call it a précis. The sentences do not join, and the examiner sees the copying immediately.",
+   "model": {
+    "q": "Write a précis of the following passage in about one third of its length and give it a suitable title: \"The embassy of the last century was built for a world in which news travelled slowly. An ambassador was the eyes, ears and voice of a distant government. He wrote long dispatches, waited weeks for instructions and often had to decide for himself. Today a president can speak directly to another president, a minister can read the local newspapers of any capital before breakfast, and a trader can find a foreign buyer without asking anyone. It is natural to ask whether embassies are still worth their cost. Several governments, under pressure to save money, have already closed some of their smaller missions.\nThe argument for closing them is stronger than diplomats like to admit. Some missions do little more than receive visitors from home and attend receptions given by other missions. Their reports repeat what the press has already published. Buildings are rented in expensive districts, while the citizens who need help live in industrial towns far away. If an embassy cannot say what would be lost by its absence, it has no right to complain when the accountants arrive.\nYet the conclusion that embassies are outdated rests on a confusion between information and understanding. Information is everywhere; understanding is not. A newspaper reports that a minister has resigned. A good diplomat knows why he resigned, who will replace him and whether the new person will keep the promises of the old one. Such knowledge comes from years of conversation, and people do not speak frankly to a screen. Trust is local. It grows over tea, in hospitals after an earthquake and at the funerals of friends.\nThere is also the matter of citizens. Millions of people now work, study and travel outside their own countries. When a worker is injured on a building site or a student is arrested by mistake, a website cannot sit beside the bed or stand in the court. For many of these people the consular window is the only face of their state that they will ever see abroad. They judge their whole government by the way they are treated there.\nThe sensible course, therefore, is neither to keep every mission for the sake of prestige nor to close them for the sake of savings. It is to ask of each one what work it does and who benefits from it. Some can be merged, some can share a building with a friendly country, and some should be moved to the cities where citizens actually live. The money saved should go to language training and to more staff at the windows where the queues are longest. An embassy is justified not by the flag on its roof but by the people who leave its door with their problem solved.\"",
+    "marks": 15,
+    "outline": [
+     "Title",
+     "About one third of the original length",
+     "Criticism and defence both present",
+     "Two reasons: understanding and citizens",
+     "Recommendation kept, examples removed"
+    ],
+    "ans": "The Modern Embassy: Reform, Not Closure\nEmbassies were once a government's only eyes and voice abroad. Since leaders, ministers and traders now communicate directly, many ask whether missions deserve their cost, and some have been closed. The criticism is partly just: certain missions merely attend receptions and repeat press reports, far from the citizens who need them.\nEmbassies are nevertheless still necessary for two reasons. First, they provide understanding, not simply information. Personal contact, built over years, reveals why events happen and what will follow. Secondly, they serve citizens. Injured workers and arrested students need a person beside them, and people judge their state by its consular service.\nGovernments should therefore examine the usefulness of each mission instead of keeping or closing all. Some may be merged, shared or moved nearer to citizens, and the savings spent on language training and additional consular staff. An embassy is justified by the problems it solves, not by prestige."
+   },
+   "q": [
+    {
+     "q": "A passage has 480 words. How long should the précis be under the rule in this paper?",
+     "o": [
+      "About 48 words",
+      "About 240 words",
+      "About 320 words",
+      "About 160 words"
+     ],
+     "a": 3,
+     "x": "One third of 480 is 160.",
+     "lv": 1
+    },
+    {
+     "q": "Which of these should normally be left out of a précis?",
+     "o": [
+      "The conclusion",
+      "An example that illustrates a point already stated",
+      "The main argument",
+      "The reason for the main argument"
+     ],
+     "a": 1,
+     "x": "Examples support a point but do not add a new one, so they are the first thing to cut.",
+     "lv": 1
+    },
+    {
+     "q": "Best compression of \"He wrote long dispatches, waited weeks for instructions and often had to decide for himself\" is",
+     "o": [
+      "He communicated slowly and often acted independently.",
+      "He wrote, waited and decided for weeks.",
+      "He was lazy in sending letters.",
+      "He had no instructions at all."
+     ],
+     "a": 0,
+     "x": "It keeps both ideas, slow communication and independent decision, in very few words.",
+     "lv": 2
+    }
+   ]
+  },
+  {
+   "t": "First person note",
+   "en": "Section D (a): diplomatic correspondence",
+   "facts": [
+    [
+     "What it is",
+     "A signed letter in the first person (\"I have the honour to ...\"), from a minister or head of mission"
+    ],
+    [
+     "Used for",
+     "Matters of importance or personal courtesy: congratulations, condolence, presenting a new ambassador, exchange of letters that makes an agreement"
+    ],
+    [
+     "Salutation",
+     "Excellency, (or Your Excellency,)"
+    ],
+    [
+     "Opening",
+     "\"I have the honour to ...\" or \"I have great pleasure in ...\""
+    ],
+    [
+     "Close",
+     "\"Please accept, Excellency, the assurances of my highest consideration.\""
+    ],
+    [
+     "Signature",
+     "Signed by the sender, with name and post; date and place given"
+    ],
+    [
+     "Address",
+     "Full name and title of the addressee at the foot or the head of the page"
+    ],
+    [
+     "Marks",
+     "10; two pieces are chosen out of four types"
+    ]
+   ],
+   "pts": [
+    "Think of it as an official letter with ceremony. One person writes to another, so \"I\" and \"you\" (Your Excellency) are used, and there is a signature.",
+    "Three short paragraphs are enough: the occasion, the relationship and what you hope for, then the good wishes.",
+    "Mention something real in the relationship. For a neighbour this may be people-to-people ties, trade or cooperation in SAARC. One exact detail is better than five compliments.",
+    "In a congratulatory note do not raise a dispute or make a request. The occasion belongs to the other country.",
+    "In the examination never use your own name or a real office-holder's name unless the question gives it. \"Minister for Foreign Affairs\" or \"XYZ\" is safe and protects your anonymity."
+   ],
+   "tip": "Mixing the persons is the costliest fault. A note that begins \"I have the honour\" and later says \"The Ministry requests\" is neither a first person nor a third person note.",
+   "model": {
+    "q": "You are the Minister for Foreign Affairs of Nepal. Write a first person note to the Ambassador of a neighbouring country congratulating him on the 50th anniversary of his country's independence.",
+    "marks": 10,
+    "outline": [
+     "Place, date and reference",
+     "\"Excellency\" and \"I have the honour\"",
+     "Occasion, relationship, hope",
+     "No dispute or request",
+     "Formal close, signature, addressee"
+    ],
+    "ans": "Ministry of Foreign Affairs\nSingha Durbar, Kathmandu\n16 December 2026\nExcellency,\nI have the honour to extend, on behalf of the Government and people of Nepal and on my own behalf, our warmest congratulations to Your Excellency, and through you to the Government and people of your country, on the happy occasion of the fiftieth anniversary of its independence.\nOver these five decades your country has made remarkable progress in education, public health and economic development. Nepal has followed this progress with admiration and with the pleasure of a close neighbour.\nRelations between our two countries rest on geography, culture and the daily contact of our peoples. I recall with satisfaction our growing cooperation in trade, connectivity and tourism, as well as our work together in regional and multilateral forums. I am confident that these ties, founded on sovereign equality, mutual respect and mutual benefit, will become stronger in the years ahead.\nMay I also take this opportunity to convey our best wishes for the continued peace, progress and prosperity of the people of your country, and for Your Excellency's good health and success.\nPlease accept, Excellency, the assurances of my highest consideration.\n(Signature)\nMinister for Foreign Affairs\nHis Excellency\nThe Ambassador of ...\nKathmandu"
+   },
+   "q": [
+    {
+     "q": "Which opening belongs to a first person note?",
+     "o": [
+      "The Ministry of Foreign Affairs presents its compliments to ...",
+      "I have the honour to inform Your Excellency that ...",
+      "Press release: the Ministry announces ...",
+      "The two Ministers agreed that ..."
+     ],
+     "a": 1,
+     "x": "It uses \"I\" and addresses a person, while the first option is the formula of a third person note.",
+     "lv": 1
+    },
+    {
+     "q": "A congratulatory note on a national day should NOT contain",
+     "o": [
+      "good wishes for the people",
+      "a reference to friendly relations",
+      "a complaint about delayed cargo",
+      "the formal closing phrase"
+     ],
+     "a": 2,
+     "x": "A complaint does not suit a courtesy occasion; it should be raised in a separate communication.",
+     "lv": 2
+    },
+    {
+     "q": "A first person note normally ends with",
+     "o": [
+      "the signature of the sender",
+      "only a rubber stamp and no name",
+      "a list of journalists",
+      "the word \"Over\""
+     ],
+     "a": 0,
+     "x": "It is a personal official letter, so it is signed by the minister or head of mission who sends it.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "t": "Third person note (Note Verbale)",
+   "en": "Section D (b): diplomatic correspondence",
+   "facts": [
+    [
+     "What it is",
+     "Formal note in the third person from one office to another; the everyday form between a ministry and missions"
+    ],
+    [
+     "Number and date",
+     "Reference number at the top, date and place at the end"
+    ],
+    [
+     "Opening",
+     "\"The Ministry of Foreign Affairs of Nepal presents its compliments to the Embassy of ... and has the honour to ...\""
+    ],
+    [
+     "Close",
+     "\"The Ministry avails itself of this opportunity to renew to the Embassy the assurances of its highest consideration.\""
+    ],
+    [
+     "Signature",
+     "Not signed; initialled and stamped with the office seal"
+    ],
+    [
+     "Pronouns",
+     "\"The Ministry\" and \"the Embassy\"; never I, we or you"
+    ],
+    [
+     "To request",
+     "would be grateful if ..., requests the esteemed Embassy to ..."
+    ],
+    [
+     "To protest",
+     "expresses its serious concern ..., requests that such acts not be repeated"
+    ],
+    [
+     "Aide-memoire",
+     "Less formal summary, without the compliments"
+    ]
+   ],
+   "pts": [
+    "A note verbale speaks for an office, not a person. That is why there is no \"I\" and no signature.",
+    "Give the facts in a fixed order: what happened or is needed, when and where, the legal or factual basis, then the exact request and the date by which a reply is needed.",
+    "The compliments remain even in a protest note. The firmness is in the facts and the verbs: \"regrets\", \"is concerned\", \"strongly protests\" are three different levels.",
+    "Cite the legal basis when there is one. For access to a detained citizen it is Article 36 of the Vienna Convention on Consular Relations 1963.",
+    "Keep to one subject in one note. A second matter needs a second note with its own number."
+   ],
+   "tip": "\"Avail\" needs a reflexive pronoun here: \"avails itself of this opportunity\". Writing \"avails this opportunity\" in the last line is a very common error.",
+   "model": {
+    "q": "As an officer of the Embassy of Nepal, draft a third person note to the Foreign Ministry of the host country requesting consular access to two detained Nepali workers.",
+    "marks": 10,
+    "outline": [
+     "Reference number, compliments formula",
+     "Facts: who, when, where",
+     "Basis: Article 36, VCCR 1963",
+     "Clear requests",
+     "Closing formula, no signature, seal, place and date"
+    ],
+    "ans": "No. 125/2026\nThe Embassy of Nepal presents its compliments to the Ministry of Foreign Affairs of ... and has the honour to bring the following matter to the kind attention of the Ministry.\nThe Embassy has been informed by a family member that two Nepali nationals, employed by a construction company in the capital, were detained by the local police on 10 December 2026. Their names and passport numbers are given in the attached list. The Embassy has not yet received any official information on the reasons for the detention or the place where they are being held.\nIn accordance with Article 36 of the Vienna Convention on Consular Relations 1963, the Embassy requests the esteemed Ministry kindly:\n1. to confirm the detention, the charges, if any, and the place of custody;\n2. to arrange at the earliest possible date for a consular officer of the Embassy to visit the two nationals and to speak with them; and\n3. to ensure that they receive legal assistance and the help of an interpreter.\nThe Embassy fully respects the laws of the host country and its judicial process. It would be grateful for an early reply, as the families in Nepal are deeply anxious.\nThe Embassy of Nepal avails itself of this opportunity to renew to the Ministry of Foreign Affairs the assurances of its highest consideration.\n(Initials and seal of the Embassy)\n16 December 2026\nMinistry of Foreign Affairs of ...\nAttachment: as stated"
+   },
+   "q": [
+    {
+     "q": "Which sentence is correct in a third person note?",
+     "o": [
+      "The Embassy avails this opportunity to renew its assurances.",
+      "I avail of the opportunity to renew to you our assurances.",
+      "The Embassy avails itself of this opportunity to renew to the Ministry the assurances of its highest consideration.",
+      "We are thanking you for this opportunity and for the highest consideration of your Ministry."
+     ],
+     "a": 2,
+     "x": "The verb is reflexive, \"avails itself of\", and the note keeps the third person throughout.",
+     "lv": 1
+    },
+    {
+     "q": "How is a note verbale normally authenticated?",
+     "o": [
+      "It is signed by the ambassador with full name",
+      "It is signed by two witnesses",
+      "It is read aloud and not written",
+      "It is initialled and sealed, without a full signature"
+     ],
+     "a": 3,
+     "x": "It speaks for the office, so the seal and initials are used in place of a personal signature.",
+     "lv": 1
+    },
+    {
+     "q": "A ministry wants to ask all embassies in the capital for the names of new staff by a fixed date. The most suitable form is",
+     "o": [
+      "a third person note",
+      "a joint communiqué",
+      "a first person note of congratulation",
+      "a letter of credence"
+     ],
+     "a": 0,
+     "x": "It is a routine request from office to office, which is the ordinary use of a note verbale.",
+     "lv": 2
+    }
+   ]
+  },
+  {
+   "t": "Joint communiqué and press statement",
+   "en": "Section D (c) and (d): diplomatic correspondence",
+   "facts": [
+    [
+     "Joint communiqué",
+     "Text agreed and issued by two or more sides after a visit or meeting"
+    ],
+    [
+     "Press statement",
+     "Text issued by one side to state its position or inform the public"
+    ],
+    [
+     "Communiqué verbs",
+     "agreed, reaffirmed, noted, welcomed, expressed concern, decided"
+    ],
+    [
+     "\"The two sides agreed\"",
+     "Both accept it"
+    ],
+    [
+     "\"The Nepali side raised ...\"",
+     "Only Nepal said it; the other side has not accepted it"
+    ],
+    [
+     "Order of a communiqué",
+     "Visit and dates; atmosphere; subjects; decisions; invitation to a return visit; place and date"
+    ],
+    [
+     "Order of a press statement",
+     "Headline; place and date; main news; details; position; contact"
+    ],
+    [
+     "Voice",
+     "Communiqué: \"the two Ministers\"; press statement: \"the Ministry\" or \"the Government of Nepal\""
+    ],
+    [
+     "Marks",
+     "10 each"
+    ]
+   ],
+   "pts": [
+    "Every verb in a communiqué has been bargained over. \"Discussed\" means they talked; \"agreed\" means there is a decision; \"noted\" means one side heard it and promised nothing. Choose deliberately.",
+    "In a press statement put the news in the first sentence. Journalists cut from the bottom.",
+    "Number the operative paragraphs of a communiqué. It makes the text look right and helps you to cover the question.",
+    "A press statement on a crisis should do four things: state the facts known, express sympathy or concern, say what the government is doing, and tell citizens what they should do.",
+    "Avoid adjectives such as \"historic\" and \"unprecedented\". Facts and dates carry more weight, and you have only about 20 minutes for each piece."
+   ],
+   "tip": "Do not write a joint communiqué from one country's side. Words such as \"our\" and \"we demand\" show at once that the candidate has confused it with a press statement.",
+   "model": {
+    "q": "(c) Nepal and a neighbouring mountain country have held talks on melting glaciers and climate change. Draft a joint communiqué. (d) Draft a press statement of the Ministry of Foreign Affairs of Nepal on the safety of Nepalis after an outbreak of fighting in a country where many of them work. (10 + 10)",
+    "marks": 20,
+    "outline": [
+     "(c) Title, occasion, numbered paragraphs, agreed verbs",
+     "(c) Place, date, both sides equal",
+     "(d) Headline, date, first sentence carries the news",
+     "(d) Concern, action taken, advice, contact"
+    ],
+    "ans": "(c) JOINT COMMUNIQUÉ\nKathmandu, 16 December 2026\n1. The Foreign Ministers of the two countries met in Kathmandu on 15 and 16 December 2026. The talks were held in a friendly and constructive atmosphere.\n2. The two Ministers expressed deep concern over the rapid melting of glaciers in the Himalaya and its effect on water, agriculture and the safety of people living downstream.\n3. They agreed to exchange data on glaciers, glacial lakes and river flow regularly, and to establish a joint working group of experts, which will hold its first meeting within six months.\n4. They agreed to develop early warning systems for glacial lake outburst floods in shared river basins.\n5. They reaffirmed their commitment to the Paris Agreement and called for easier and larger grant-based climate finance for mountain countries.\n6. They decided to coordinate their positions in international climate negotiations.\n7. The visiting Minister thanked the Government of Nepal for its warm hospitality and invited the Foreign Minister of Nepal to pay a visit. The invitation was accepted with pleasure. Dates will be settled through diplomatic channels.\n(d) PRESS STATEMENT\nMinistry of Foreign Affairs, Kathmandu, 16 December 2026\nSafety of Nepali nationals in ...\nThe Government of Nepal is closely following the fighting that began in ... on 14 December and is in constant contact with the Nepali Embassy there. According to the information received so far, no Nepali has been reported killed or injured.\nNepal is deeply concerned at the loss of civilian lives. It calls on all parties to stop the violence, protect civilians, including migrant workers, and resolve their differences through dialogue.\nThe Embassy is collecting details of Nepalis in the affected areas, and the Ministry is coordinating with the host government and other agencies on a plan for their safe movement, if required.\nNepali nationals are advised to remain indoors, follow the instructions of local authorities, avoid unverified information on social media and register their names with the Embassy. Those planning to travel to the country are requested to postpone their journey until further notice.\nThe telephone numbers of the Embassy and of the Ministry's control room are attached. Further information will be released as it becomes available.\nSpokesperson, Ministry of Foreign Affairs"
+   },
+   "q": [
+    {
+     "q": "A communiqué says \"The Nepali side raised the issue of air routes. The other side took note of it.\" This means",
+     "o": [
+      "both sides agreed on new air routes",
+      "the other side heard the point but made no commitment",
+      "the other side rejected Nepal in public",
+      "Nepal withdrew the issue"
+     ],
+     "a": 1,
+     "x": "\"Took note\" records that the matter was heard and nothing more; agreement would be written as \"agreed\".",
+     "lv": 2
+    },
+    {
+     "q": "Which document is issued in the name of both sides after official talks?",
+     "o": [
+      "Press statement",
+      "Note verbale",
+      "Letter of credence",
+      "Joint communiqué"
+     ],
+     "a": 3,
+     "x": "A joint communiqué is agreed by the parties together, whereas a press statement is one side's text.",
+     "lv": 1
+    },
+    {
+     "q": "In a press statement about a disaster abroad, which information should come first?",
+     "o": [
+      "The main news about the situation and Nepali citizens",
+      "The history of relations with the country",
+      "The address of the Ministry's website",
+      "The career of the spokesperson"
+     ],
+     "a": 0,
+     "x": "Readers and journalists need the main news at once, so it goes in the first sentence.",
+     "lv": 1
+    }
+   ]
+  }
+ ]
+}

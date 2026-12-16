@@ -1,0 +1,611 @@
+{
+ "id": "e02",
+ "unit": "3.2",
+ "n": "Vocabulary I: synonyms, antonyms and meaning in context",
+ "en": "Vocabulary I: Synonyms, Antonyms, Meaning",
+ "sum": "Decide the part of speech and the sense in the sentence first; only then compare the options.",
+ "asof": "2083-09",
+ "src": [],
+ "cards": [
+  {
+   "t": "Synonyms",
+   "en": "Words with a similar meaning",
+   "facts": [
+    [
+     "abandon",
+     "leave, desert (छोड्नु)"
+    ],
+    [
+     "brief",
+     "short, concise (छोटो)"
+    ],
+    [
+     "commence",
+     "begin, start (सुरु गर्नु)"
+    ],
+    [
+     "diligent",
+     "hard-working, industrious (मिहिनेती)"
+    ],
+    [
+     "eminent",
+     "famous, distinguished (प्रख्यात)"
+    ],
+    [
+     "feasible",
+     "possible, practicable (सम्भव, व्यावहारिक)"
+    ],
+    [
+     "mitigate",
+     "lessen, ease (कम गर्नु)"
+    ],
+    [
+     "prudent",
+     "wise, careful (विवेकी)"
+    ],
+    [
+     "scarce",
+     "rare, insufficient (दुर्लभ)"
+    ],
+    [
+     "transparent",
+     "clear, open (पारदर्शी)"
+    ]
+   ],
+   "pts": [
+    "A synonym must have the same part of speech as the word given. If the word is a verb, strike out the nouns and adjectives first.",
+    "Very few words are exact equals. The question asks for the closest meaning, so compare the options with each other. सबैभन्दा नजिकको अर्थ रोज्ने हो, पूरै उस्तै शब्द खोज्ने होइन।",
+    "Check the feeling of the word. \"Slim\" and \"skinny\" both mean thin, but the first is praise and the second is not.",
+    "Learn new words in pairs from your office and newspaper reading: \"mitigate risk\", \"feasible plan\", \"prudent decision\"."
+   ],
+   "tip": "Words that look alike are common traps. \"Eminent\" (famous) is not \"imminent\" (about to happen).",
+   "q": [
+    {
+     "q": "Choose the word closest in meaning to \"reluctant\": \"He was reluctant to sign the paper.\"",
+     "o": [
+      "unable",
+      "unwilling",
+      "eager",
+      "careless"
+     ],
+     "a": 1,
+     "x": "\"Reluctant\" means not wanting to do something; being unable is a different idea.",
+     "lv": 1
+    },
+    {
+     "q": "Choose the word closest in meaning to \"abundant\".",
+     "o": [
+      "plentiful",
+      "expensive",
+      "absent",
+      "scarce"
+     ],
+     "a": 0,
+     "x": "\"Abundant\" means existing in large quantities.",
+     "lv": 1
+    },
+    {
+     "q": "Choose the word closest in meaning to \"candid\": \"She gave a candid reply.\"",
+     "o": [
+      "short",
+      "rude",
+      "frank",
+      "secret"
+     ],
+     "a": 2,
+     "x": "A candid reply is honest and open, which is what \"frank\" means.",
+     "lv": 1
+    },
+    {
+     "q": "Choose the word closest in meaning to \"alleviate\": \"The grant will alleviate poverty.\"",
+     "o": [
+      "measure",
+      "increase",
+      "hide",
+      "reduce"
+     ],
+     "a": 3,
+     "x": "To alleviate a problem is to make it less severe.",
+     "lv": 1
+    },
+    {
+     "q": "Choose the word closest in meaning to \"obsolete\".",
+     "o": [
+      "broken",
+      "outdated",
+      "modern",
+      "costly"
+     ],
+     "a": 1,
+     "x": "An obsolete thing is no longer used because something newer has replaced it; it need not be broken.",
+     "lv": 2
+    },
+    {
+     "q": "Choose the word closest in meaning to \"meticulous\": \"He keeps meticulous records.\"",
+     "o": [
+      "very careful",
+      "very long",
+      "very old",
+      "very private"
+     ],
+     "a": 0,
+     "x": "A meticulous person gives great attention to detail.",
+     "lv": 2
+    },
+    {
+     "q": "Choose the word closest in meaning to \"imminent\": \"A decision is imminent.\"",
+     "o": [
+      "famous",
+      "impossible",
+      "very important",
+      "about to happen"
+     ],
+     "a": 3,
+     "x": "\"Imminent\" refers to something coming very soon; \"eminent\" is the word for famous.",
+     "lv": 2
+    },
+    {
+     "q": "Choose the word closest in meaning to \"persuade\".",
+     "o": [
+      "follow",
+      "prevent",
+      "convince",
+      "punish"
+     ],
+     "a": 2,
+     "x": "To persuade someone is to make them agree by giving reasons.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "t": "Antonyms",
+   "en": "Words with an opposite meaning",
+   "facts": [
+    [
+     "Prefix un-",
+     "willing / unwilling, lawful / unlawful"
+    ],
+    [
+     "Prefix in-, im-, il-, ir-",
+     "accurate / inaccurate, mature / immature, legal / illegal, regular / irregular"
+    ],
+    [
+     "Prefix dis-",
+     "honest / dishonest, obey / disobey"
+    ],
+    [
+     "Prefix mis-",
+     "means wrongly, not opposite: misuse, misjudge"
+    ],
+    [
+     "expand",
+     "contract (फैलिनु / खुम्चिनु)"
+    ],
+    [
+     "optimist",
+     "pessimist (आशावादी / निराशावादी)"
+    ],
+    [
+     "temporary",
+     "permanent (अस्थायी / स्थायी)"
+    ],
+    [
+     "ancient",
+     "modern (प्राचीन / आधुनिक)"
+    ],
+    [
+     "deficit",
+     "surplus (घाटा / बचत)"
+    ],
+    [
+     "voluntary",
+     "compulsory (स्वैच्छिक / अनिवार्य)"
+    ]
+   ],
+   "pts": [
+    "Say the meaning of the word to yourself first, then think of the opposite, and only then read the options.",
+    "One option is usually a synonym. परीक्षामा हतार गर्दा धेरैले समानार्थी शब्द नै रोज्छन्, त्यसैले \"opposite\" शब्दमा घेरा लगाउनुहोस्।",
+    "Keep the degree equal. The opposite of \"hot\" is \"cold\", not \"cool\".",
+    "Some words only look negative. \"Invaluable\" means extremely valuable, and \"flammable\" and \"inflammable\" mean the same thing."
+   ],
+   "tip": "\"Disinterested\" means fair and impartial. It is not the normal opposite of \"interested\"; that is \"uninterested\".",
+   "q": [
+    {
+     "q": "Choose the word opposite in meaning to \"transparent\": \"The process must be transparent.\"",
+     "o": [
+      "clear",
+      "opaque",
+      "quick",
+      "legal"
+     ],
+     "a": 1,
+     "x": "\"Opaque\" means not able to be seen through or understood.",
+     "lv": 1
+    },
+    {
+     "q": "Choose the word opposite in meaning to \"scarcity\".",
+     "o": [
+      "abundance",
+      "poverty",
+      "shortage",
+      "demand"
+     ],
+     "a": 0,
+     "x": "Scarcity is a lack of something, and abundance is a large supply of it.",
+     "lv": 1
+    },
+    {
+     "q": "Choose the word opposite in meaning to \"hostile\".",
+     "o": [
+      "silent",
+      "foreign",
+      "friendly",
+      "unkind"
+     ],
+     "a": 2,
+     "x": "A hostile person behaves like an enemy; the opposite is friendly.",
+     "lv": 1
+    },
+    {
+     "q": "Choose the word opposite in meaning to \"compulsory\".",
+     "o": [
+      "difficult",
+      "official",
+      "necessary",
+      "optional"
+     ],
+     "a": 3,
+     "x": "Something compulsory must be done, while something optional may be left out.",
+     "lv": 1
+    },
+    {
+     "q": "Choose the word opposite in meaning to \"frugal\": \"He leads a frugal life.\"",
+     "o": [
+      "extravagant",
+      "simple",
+      "honest",
+      "healthy"
+     ],
+     "a": 0,
+     "x": "A frugal person spends little; an extravagant person spends too much.",
+     "lv": 2
+    },
+    {
+     "q": "Choose the word opposite in meaning to \"ambiguous\": \"The rule is ambiguous.\"",
+     "o": [
+      "old",
+      "clear",
+      "doubtful",
+      "strict"
+     ],
+     "a": 1,
+     "x": "An ambiguous rule can be understood in more than one way, so the opposite is clear.",
+     "lv": 2
+    },
+    {
+     "q": "Choose the word opposite in meaning to \"invaluable\": \"Her help was invaluable.\"",
+     "o": [
+      "valuable",
+      "priceless",
+      "worthless",
+      "free"
+     ],
+     "a": 2,
+     "x": "\"Invaluable\" means extremely valuable, so its opposite is \"worthless\".",
+     "lv": 2
+    },
+    {
+     "q": "Choose the word opposite in meaning to \"deteriorate\": \"The road may deteriorate.\"",
+     "o": [
+      "widen",
+      "end",
+      "decay",
+      "improve"
+     ],
+     "a": 3,
+     "x": "To deteriorate is to become worse.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "t": "Meaning in context",
+   "en": "Contextual meaning",
+   "facts": [
+    [
+     "Contextual meaning",
+     "The sense a word takes from the sentence around it"
+    ],
+    [
+     "Definition clue",
+     "or, that is, which means"
+    ],
+    [
+     "Contrast clue",
+     "but, although, unlike, however"
+    ],
+    [
+     "Cause clue",
+     "because, so, therefore"
+    ],
+    [
+     "Example clue",
+     "such as, for instance, including"
+    ],
+    [
+     "address",
+     "a place / to speak to / to deal with a problem"
+    ],
+    [
+     "bear",
+     "an animal / to carry / to tolerate"
+    ],
+    [
+     "issue",
+     "a problem / to give out officially / one number of a magazine"
+    ],
+    [
+     "run",
+     "to move fast / to manage / to operate"
+    ]
+   ],
+   "pts": [
+    "Cover the word and fill the gap with your own simple word. Then choose the option nearest to it.",
+    "Use the clue word. In \"He is usually talkative, but today he was taciturn\", the word \"but\" tells you that \"taciturn\" means silent.",
+    "Office English uses common words in special senses: \"address a grievance\", \"issue a notice\", \"table a proposal\". साधारण अर्थ सबैतिर मिल्दैन।",
+    "Always put your answer back in the sentence and read it once. The grammar and the sense must both fit."
+   ],
+   "tip": "All four options may be correct dictionary meanings of the word. Only one fits the sentence.",
+   "q": [
+    {
+     "q": "What does \"address\" mean in \"The ministry must address the shortage of teachers\"?",
+     "o": [
+      "locate",
+      "speak to",
+      "write to",
+      "deal with"
+     ],
+     "a": 3,
+     "x": "A ministry can deal with a shortage; it cannot speak or write to one.",
+     "lv": 1
+    },
+    {
+     "q": "What does \"bear\" mean in \"The office will bear the cost of travel\"?",
+     "o": [
+      "give birth to",
+      "pay for",
+      "tolerate with pain",
+      "refuse"
+     ],
+     "a": 1,
+     "x": "To bear a cost is to accept responsibility for paying it.",
+     "lv": 1
+    },
+    {
+     "q": "\"Unlike his talkative brother, Hari is taciturn.\" Here \"taciturn\" means",
+     "o": [
+      "speaking very little",
+      "very intelligent",
+      "speaking very loudly",
+      "quick to anger"
+     ],
+     "a": 0,
+     "x": "\"Unlike\" sets up a contrast with \"talkative\".",
+     "lv": 1
+    },
+    {
+     "q": "What does \"issued\" mean in \"The district office issued a notice yesterday\"?",
+     "o": [
+      "translated",
+      "argued about",
+      "gave out officially",
+      "cancelled"
+     ],
+     "a": 2,
+     "x": "Offices issue notices, licences and orders when they give them out formally.",
+     "lv": 1
+    },
+    {
+     "q": "\"The evidence was so meagre that the case was dropped.\" Here \"meagre\" means",
+     "o": [
+      "too little",
+      "well hidden",
+      "very strong",
+      "false"
+     ],
+     "a": 0,
+     "x": "The case was dropped because there was not enough evidence.",
+     "lv": 2
+    },
+    {
+     "q": "What does \"sound\" mean in \"She gave sound advice to the trainees\"?",
+     "o": [
+      "secret",
+      "sensible and reliable",
+      "loud and clear",
+      "musical"
+     ],
+     "a": 1,
+     "x": "As an adjective before \"advice\", \"sound\" means based on good judgement.",
+     "lv": 2
+    },
+    {
+     "q": "\"The river swelled overnight and inundated the fields.\" Here \"inundated\" means",
+     "o": [
+      "divided",
+      "dried",
+      "enriched",
+      "flooded"
+     ],
+     "a": 3,
+     "x": "A swollen river covers fields with water.",
+     "lv": 1
+    },
+    {
+     "q": "What does \"exercise\" mean in \"Officers should exercise restraint in public\"?",
+     "o": [
+      "write answers to",
+      "train the body",
+      "use or show",
+      "avoid"
+     ],
+     "a": 2,
+     "x": "To exercise restraint, power or a right is to use it.",
+     "lv": 2
+    }
+   ]
+  },
+  {
+   "t": "Literal meaning and confusing pairs",
+   "en": "Commonly confused words",
+   "facts": [
+    [
+     "affect / effect",
+     "affect = to influence (verb); effect = result (noun)"
+    ],
+    [
+     "accept / except",
+     "accept = receive; except = leaving out"
+    ],
+    [
+     "advice / advise",
+     "advice = noun; advise = verb"
+    ],
+    [
+     "economic / economical",
+     "economic = about the economy; economical = not wasteful"
+    ],
+    [
+     "historic / historical",
+     "historic = important in history; historical = about the past"
+    ],
+    [
+     "continual / continuous",
+     "continual = again and again; continuous = without a break"
+    ],
+    [
+     "principal / principle",
+     "principal = chief, main; principle = rule or belief"
+    ],
+    [
+     "personal / personnel",
+     "personal = private; personnel = staff"
+    ],
+    [
+     "precede / proceed",
+     "precede = come before; proceed = go forward"
+    ],
+    [
+     "respectfully / respectively",
+     "respectfully = with respect; respectively = in the same order"
+    ]
+   ],
+   "pts": [
+    "The literal meaning is the plain dictionary sense, and parts of a word help you reach it: \"discolour\" = dis (away) + colour, so to spoil or stain the colour.",
+    "For -ice and -ise pairs, remember: advice and practice with c are nouns; advise and practise with s are verbs in British spelling. नाममा c, क्रियामा s।",
+    "\"Effect\" can also be a verb meaning to bring about: \"to effect a change\". It is formal and less common, so \"affect\" is the usual verb.",
+    "When two options look alike, decide the part of speech the sentence needs before you think about meaning."
+   ],
+   "tip": "\"Yours respectively\" at the end of an application is wrong. Write \"Yours respectfully\" or \"Yours faithfully\".",
+   "q": [
+    {
+     "q": "Which word completes the sentence? \"The strike will ____ the supply of fuel.\"",
+     "o": [
+      "effective",
+      "affection",
+      "effect",
+      "affect"
+     ],
+     "a": 3,
+     "x": "A verb meaning \"influence\" is needed after \"will\", and that is \"affect\".",
+     "lv": 1
+    },
+    {
+     "q": "Which word completes the sentence? \"All members ____ Rita signed the minutes.\"",
+     "o": [
+      "except",
+      "expect",
+      "accept",
+      "excerpt"
+     ],
+     "a": 0,
+     "x": "\"Except\" means leaving out, so everyone but Rita signed.",
+     "lv": 1
+    },
+    {
+     "q": "Which word completes the sentence? \"A small car is more ____ because it uses less fuel.\"",
+     "o": [
+      "economics",
+      "economy",
+      "economical",
+      "economic"
+     ],
+     "a": 2,
+     "x": "\"Economical\" describes something that saves money or fuel.",
+     "lv": 2
+    },
+    {
+     "q": "Which word completes the sentence? \"The first and second prizes went to Sita and Gopal ____.\"",
+     "o": [
+      "respectfully",
+      "respectively",
+      "respectably",
+      "respectedly"
+     ],
+     "a": 1,
+     "x": "\"Respectively\" shows that the two lists follow the same order.",
+     "lv": 1
+    },
+    {
+     "q": "Which word completes the sentence? \"Honesty is a ____ that no officer should give up.\"",
+     "o": [
+      "prince",
+      "principal",
+      "principality",
+      "principle"
+     ],
+     "a": 3,
+     "x": "A moral rule or belief is a principle.",
+     "lv": 1
+    },
+    {
+     "q": "Which word completes the sentence? \"The office will recruit new ____ this year.\"",
+     "o": [
+      "personality",
+      "personnel",
+      "personal",
+      "personally"
+     ],
+     "a": 1,
+     "x": "\"Personnel\" means the people employed in an organization.",
+     "lv": 1
+    },
+    {
+     "q": "\"To dishearten\" someone means to",
+     "o": [
+      "remove the heart by surgery",
+      "lose one's way",
+      "take away courage or hope",
+      "make someone angry"
+     ],
+     "a": 2,
+     "x": "The prefix \"dis-\" removes, and \"heart\" here stands for courage.",
+     "lv": 2
+    },
+    {
+     "q": "Which word completes the sentence? \"Lunch will ____ the second session, so eat before you go in.\"",
+     "o": [
+      "precede",
+      "procedure",
+      "process",
+      "proceed"
+     ],
+     "a": 0,
+     "x": "\"Precede\" means to come before something in time.",
+     "lv": 2
+    }
+   ]
+  }
+ ]
+}
