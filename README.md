@@ -13,4 +13,4 @@ Every save keeps the old version in `backup/`. To put changes online, upload the
 `data/l/<lesson>.js` is one file per lesson, so a members-only server can serve them later. Until then every lesson is public to
 anyone who has the site address.
 
-Photo: Singha Durbar by Ashim nep, CC BY-SA 4.0 (keep the credit in the footer). Fonts: Mukta and Kalam, Open Font License.
+Photo: Singha Durbar western gate by Sergey Ashmarin, CC BY-SA 3.0, resized, one face blurred (keep the credit in the footer). Fonts: Mukta and Kalam, Open Font License.
